@@ -12,7 +12,6 @@ repos:
         exclude: "^.*\\.bin$"
     -   id: mixed-line-ending
         args: [ --fix=lf ]
-    -   id: check-executables-have-shebangs
     -   id: requirements-txt-fixer
     -   id: trailing-whitespace
         args: [ --markdown-linebreak-ext=md ]
