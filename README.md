@@ -13,6 +13,23 @@ several undocumented functions for reading status registers and reading, modifyi
 
 The library is fully type-hinted.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+## Contents
+
+- [Supported GPIB Hardware](#supported-gpib-hardware)
+- [Documentation](#documentation)
+- [Setup](#setup)
+- [Usage](#usage)
+- [Unit Tests](#unit-tests)
+- [Thanks](#thanks)
+- [Versioning](#versioning)
+- [Authors](#authors)
+- [License](#license)
+
+<!-- END doctoc -->
+
 ## Supported GPIB Hardware
 |Device|Supported|Tested|Comments|
 |--|--|--|--|
@@ -27,7 +44,7 @@ The full documentation can be found on GitHub Pages:
 [Numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html) style for documentation and
 [Sphinx](https://www.sphinx-doc.org/en/master/index.html) for compiling it.
 
-# Setup
+## Setup
 To install the library in a virtual environment (always use venvs with every project):
 ```bash
 python3 -m venv env  # virtual environment, optional
@@ -106,7 +123,7 @@ except KeyboardInterrupt:
 
 See [examples/](https://github.com/PatrickBaus/pyAsyncHP3478A/tree/master/examples/) for more working examples.
 
-# Unit Tests
+## Unit Tests
 There are unit tests available for the calram encoder and decoder.
 ```bash
 source env/bin/activate  # only if the virtual environment is used
