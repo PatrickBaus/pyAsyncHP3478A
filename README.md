@@ -13,6 +13,21 @@ several undocumented functions for reading status registers and reading, modifyi
 
 The library is fully type-hinted.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+  - [Supported GPIB Hardware](#supported-gpib-hardware)
+  - [Documentation](#documentation)
+- [Setup](#setup)
+  - [Usage](#usage)
+- [Unit Tests](#unit-tests)
+  - [Thanks](#thanks)
+  - [Versioning](#versioning)
+  - [Authors](#authors)
+  - [License](#license)
+
+<!-- END doctoc -->
+
 ## Supported GPIB Hardware
 |Device|Supported|Tested|Comments|
 |--|--|--|--|
